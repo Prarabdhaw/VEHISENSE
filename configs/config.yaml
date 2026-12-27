@@ -1,0 +1,33 @@
+project:
+  name: VEHISENSE
+  version: 1.0.0
+
+classes:
+  0: car
+  1: motorcycle
+  number_of_classes: 2
+
+detection:
+  model: yolov8n.pt
+  image_size: 640
+  confidence_threshold: 0.50
+  iou_threshold: 0.45
+
+tracking:
+  max_disappeared: 10
+  max_distance: 150
+  min_iou: 0.05
+
+counting:
+  line_position: 0.50
+  direction: both
+
+occupancy:
+  enabled: true
+  formula: total_in - total_out
+
+display:
+  show_tracking_ids: true
+  show_bounding_boxes: true
+  show_counting_line: true
+  show_hud: true
