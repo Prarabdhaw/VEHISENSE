@@ -24,14 +24,13 @@ data/raw/
 data/processed/
 data/annotations/
 
-# Model weights
-models/*.pt
-models/*.pth
-models/*.onnx
+# Model weights and exported models
+*.pt
+*.pth
+*.onnx
 
 # Generated outputs
-outputs/videos/
-outputs/logs/
+outputs/
 
 # Jupyter
 .ipynb_checkpoints/
