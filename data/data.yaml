@@ -1,0 +1,9 @@
+path: data/processed/Nepal-Sideview-Annotated
+
+train: train/images
+val: val/images
+test: test/images
+
+names:
+  0: car
+  1: motorcycle
